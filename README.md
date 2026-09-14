@@ -1,15 +1,18 @@
-# slot-machine-
-slot machine hw
-Description
+TODO LIST APP
+T0-Do list hw
 
-Users can choose a minimum or maximum bet, spin three reels with randomly generated icons, and win credits when all three reels match. The game also tracks the user’s credits and includes a reset option to start the game over.
+
+
+
+Description
+Users can select a date and time, add tasks to their list, edit or delete tasks, and mark tasks as completed. This project helped me practice working with user input, functions, event listeners, and updating elements on the page with JavaScript.
+
 
 
 Tech Stack
-
-HTML — Built the structure of the slot machine, including the reels, betting buttons, credits display, and game controls.
-CSS — Styled the slot machine layout, buttons, reels, images, and overall appearance of the game.
-JavaScript — Added the game functionality, including random reel spins, betting, tracking credits, determining wins, and resetting the game.
+HTML — Created the structure of the To-Do App, including the date and time inputs, task input, and buttons,
+CSS — Styled the layout, task list, buttons, background, and overall appearance of the app.
+JavaScript — Added the app's functionality, allowing users to add, edit, delete, and complete tasks, as well as display the selected date and time.
 
 How to Run Locally
 Clone or download this repository to your computer.
