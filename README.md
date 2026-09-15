@@ -1,5 +1,15 @@
+
+
+
+
+
+I completed the challenge: 4
+I feel good about my code: 3
+I built this twice once with buttons in HTML once with buttons being visible with JavaScript. I did not like the way it looked with so many buttons using HTML. Adding the buttons using JavaScript was a but challenging at first as I had to create new elements using JS that were not in the Dom. I also need to work on the format the time are displayed,I know I could have used .split but I had a hard time understanding how it works in reformatting the date. However, the app is fully functional.
+
 <img width="1340" height="591" alt="Screenshot 2026-09-14 3 43 03 PM" src="https://github.com/user-attachments/assets/75d9223f-e972-4153-9d0b-219bb1b1c08a" />
 
+<img width="1353" height="578" alt="screenshot 2" src="https://github.com/user-attachments/assets/4120aa6c-b93c-46e1-af27-4833291325f5" />
 
 TODO LIST APP
 
