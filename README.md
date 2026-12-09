@@ -55,4 +55,4 @@ Clone or download this repository to your computer.
 Open the project folder.
 Locate the index.html file.
 Open index.html in your web browser.
-The Slot Machine game will load and be ready to play.
+The app will load and be ready to play.
